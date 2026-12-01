@@ -4966,7 +4966,7 @@
     "model": "",
     "deadline": "",
     "post_date": "2026-08-18",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -5512,7 +5512,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-09-11",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -7254,7 +7254,7 @@
   {
     "title": "Threat Intelligence Analyst, Threat Disruption",
     "company": "xAI",
-    "status": "active",
+    "status": "expired",
     "url": "https://job-boards.greenhouse.io/xai/jobs/5205499007",
     "company_url": "https://x.ai/",
     "listed_locations": "Austin, TX",
@@ -7332,7 +7332,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-10-10",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -7682,7 +7682,7 @@
     "model": "Onsite",
     "deadline": "",
     "post_date": "2026-01-08",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -8228,7 +8228,7 @@
     "model": "Remote",
     "deadline": "",
     "post_date": "2026-10-05",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -8270,7 +8270,7 @@
     "model": "Remote",
     "deadline": "",
     "post_date": "2026-10-20",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -8382,7 +8382,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-10-28",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -8458,13 +8458,13 @@
   {
     "title": "Cyber Intelligence Consultant",
     "company": "Accenture",
-    "status": "active",
+    "status": "expired",
     "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00354712_en&title=Cyber+Intelligence+Consultant",
     "company_url": "https://www.accenture.com",
     "listed_locations": "Chicago, IL, Albany, NY, Arlington, VA, Atlanta, GA, Austin, TX, Beaverton, OR, Bentonville, AR, Boston, MA, Carmel, IN, Charlotte, NC, Cincinnati, OH, Cleveland, OH, Columbus, OH, Culver City, CA, Denver, CO, Des Moines, IA, Detroit, MI, Hartford, CT, Houston, TX, Irving, TX, Kirkland, WA, Miami, FL, Milwaukee, WI, Minneapolis, MN, Morristown, NJ, Mountain View, CA, Nashville, TN, New York City, NY, Oklahoma City, OK, Orlando, FL, Overland Park, KS, Philadelphia, PA, Pittsburgh, PA, Raleigh, NC, Redmond, WA, Sacramento, CA, San Diego, CA, San Francisco, CA, Scottsdale, AZ, Seattle, WA, St. Louis, MO, St. Petersburg, FL, Walnut Creek, CA",
     "eligibility_regions": "US-All, US-East, US-West, US-Central",
     "model": "",
-    "deadline": "2026-11-30",
+    "deadline": "Expired",
     "post_date": "2026-11-03",
     "needs_manual_check": false,
     "last_manual_check": ""
@@ -8472,13 +8472,13 @@
   {
     "title": "Cyber Crisis & Readiness Manager",
     "company": "Accenture",
-    "status": "active",
+    "status": "expired",
     "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00348606_en&title=Cyber+Crisis+%26+Readiness+Manager",
     "company_url": "https://www.accenture.com",
     "listed_locations": "Chicago, IL, Albany, NY, Arlington, VA, Atlanta, GA, Austin, TX, Beaverton, OR, Bentonville, AR, Boston, MA, Carmel, IN, Charlotte, NC, Cincinnati, OH, Cleveland, OH, Columbus, OH, Culver City, CA, Denver, CO, Des Moines, IA, Detroit, MI, Hartford, CT, Houston, TX, Irving, TX, Kirkland, WA, Miami, FL, Milwaukee, WI, Minneapolis, MN, Morristown, NJ, Mountain View, CA, Nashville, TN, New York City, NY, Oklahoma City, OK, Overland Park, KS, Philadelphia, PA, Pittsburgh, PA, Raleigh, NC, Redmond, WA, Sacramento, CA, San Diego, CA, San Francisco, CA, Scottsdale, AZ, Seattle, WA, St. Louis, MO, St. Petersburg, FL, Walnut Creek, CA",
     "eligibility_regions": "US-East, US-West, US-Central",
     "model": "Hybrid",
-    "deadline": "2026-11-30",
+    "deadline": "Expired",
     "post_date": "2026-11-03",
     "needs_manual_check": false,
     "last_manual_check": ""
@@ -8500,13 +8500,13 @@
   {
     "title": "Cyber Intelligence Senior Manager, North America",
     "company": "Accenture",
-    "status": "active",
+    "status": "expired",
     "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00354699_en&title=Cyber+Intelligence+Senior+Manager%2C+North+America",
     "company_url": "https://www.accenture.com",
     "listed_locations": "Chicago, IL, Albany, NY, Arlington, VA, Atlanta, GA, Austin, TX, Beaverton, OR, Bentonville, AR, Boston, MA, Carmel, IN, Charlotte, NC, Cincinnati, OH, Cleveland, OH, Columbus, OH, Culver City, CA, Denver, CO, Des Moines, IA, Detroit, MI, Hartford, CT, Houston, TX, Irving, TX, Kirkland, WA, Miami, FL, Milwaukee, WI, Minneapolis, MN, Morristown, NJ, Mountain View, CA, Nashville, TN, New York City, NY, Oklahoma City, OK, Orlando, FL, Overland Park, KS, Philadelphia, PA, Pittsburgh, PA, Raleigh, NC, Redmond, WA, Sacramento, CA, San Diego, CA, San Francisco, CA, Scottsdale, AZ, Seattle, WA, St. Louis, MO, St. Petersburg, FL, Walnut Creek, CA",
     "eligibility_regions": "US-All, US-East, US-West, US-Central",
     "model": "",
-    "deadline": "2026-11-30",
+    "deadline": "Expired",
     "post_date": "2026-11-03",
     "needs_manual_check": false,
     "last_manual_check": ""
@@ -8536,7 +8536,7 @@
     "model": "Remote",
     "deadline": "",
     "post_date": "2026-11-03",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -8696,13 +8696,13 @@
   {
     "title": "SecOps Modernization & Agentic SOC Sr Manager",
     "company": "Accenture",
-    "status": "active",
+    "status": "expired",
     "url": "https://www.accenture.com/us-en/careers/jobdetails?id=R00351657_en&title=SecOps+Modernization+%26+Agentic+SOC+Sr+Manager",
     "company_url": "https://www.accenture.com",
     "listed_locations": "Chicago, IL, Albany, NY, Arlington, VA, Atlanta, GA, Austin, TX, Beaverton, OR, Bentonville, AR, Boston, MA, Carmel, IN, Charlotte, NC, Cincinnati, OH, Cleveland, OH, Columbus, OH, Culver City, CA, Denver, CO, Des Moines, IA, Detroit, MI, Hartford, CT, Houston, TX, Irving, TX, Kirkland, WA, Miami, FL, Milwaukee, WI, Minneapolis, MN, Morristown, NJ, Mountain View, CA, Nashville, TN, New York City, NY, Oklahoma City, OK, Orlando, FL, Overland Park, KS, Philadelphia, PA, Pittsburgh, PA, Raleigh, NC, Redmond, WA, Sacramento, CA, San Diego, CA, San Francisco, CA, Scottsdale, AZ, Seattle, WA, St. Louis, MO, St. Petersburg, FL, Walnut Creek, CA",
     "eligibility_regions": "US-East, US-West, US-Central",
     "model": "",
-    "deadline": "2026-11-30",
+    "deadline": "Expired",
     "post_date": "2026-10-29",
     "needs_manual_check": false,
     "last_manual_check": ""
@@ -8998,7 +8998,7 @@
     "model": "",
     "deadline": "",
     "post_date": "2026-10-27",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   }
 ]
