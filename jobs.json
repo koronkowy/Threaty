@@ -1766,7 +1766,7 @@
   {
     "title": "Privacy Advisor",
     "company": "DeleteMe",
-    "status": "active",
+    "status": "expired",
     "url": "https://jobs.lever.co/deleteme/4e49da0e-1d77-4a5a-9814-695b0fa1480b",
     "company_url": "https://joindeleteme.com/",
     "listed_locations": "Boston, MA",
@@ -4966,7 +4966,7 @@
     "model": "",
     "deadline": "",
     "post_date": "2026-08-18",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -5512,7 +5512,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-09-11",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -7332,7 +7332,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-10-10",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -7590,13 +7590,13 @@
   {
     "title": "Senior All-Source Investigator, Severe Harms",
     "company": "TRM Labs",
-    "status": "active",
+    "status": "expired",
     "url": "https://www.trmlabs.com/careers/4065e6e8-e66e-4794-bf3d-209d026879a8",
     "company_url": "https://www.trmlabs.com",
     "listed_locations": "Remote (US), United Kingdom, UK",
     "eligibility_regions": "US-All, Europe",
     "model": "Remote",
-    "deadline": "2026-12-01",
+    "deadline": "Expired",
     "post_date": "2026-09-02",
     "needs_manual_check": false,
     "last_manual_check": ""
@@ -7682,7 +7682,7 @@
     "model": "Onsite",
     "deadline": "",
     "post_date": "2026-01-08",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -8270,7 +8270,7 @@
     "model": "Remote",
     "deadline": "",
     "post_date": "2026-10-20",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
