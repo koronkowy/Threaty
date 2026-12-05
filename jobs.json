@@ -850,7 +850,7 @@
     "model": "",
     "deadline": "",
     "post_date": "2026-05-27",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -3580,7 +3580,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-06-16",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -3860,7 +3860,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-06-20",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -4630,7 +4630,7 @@
     "model": "Remote, Hybrid",
     "deadline": "",
     "post_date": "2026-08-14",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -7304,7 +7304,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-04-14",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -7780,7 +7780,7 @@
     "model": "",
     "deadline": "",
     "post_date": "2026-10-16",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": "2026-11-10"
   },
   {
@@ -7794,7 +7794,7 @@
     "model": "Onsite",
     "deadline": "",
     "post_date": "2026-10-16",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": "2026-10-26"
   },
   {
@@ -8270,7 +8270,7 @@
     "model": "Remote",
     "deadline": "",
     "post_date": "2026-10-20",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -8346,7 +8346,7 @@
   {
     "title": "Threat Intelligence Analyst",
     "company": "Team Cymru",
-    "status": "active",
+    "status": "expired",
     "url": "https://teamcymru.applytojob.com/apply/i2C3uTjEtS/Threat-Intelligence-Analyst?source=Our%20Career%20Page%20Widget",
     "company_url": "https://www.team-cymru.com/",
     "listed_locations": "Remote (US)",
@@ -8788,7 +8788,7 @@
     "model": "Onsite",
     "deadline": "",
     "post_date": "2026-11-04",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -8886,7 +8886,7 @@
     "model": "Onsite",
     "deadline": "",
     "post_date": "2026-11-02",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -8900,7 +8900,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-11-02",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -8942,7 +8942,7 @@
     "model": "Onsite",
     "deadline": "",
     "post_date": "2026-11-05",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -8984,7 +8984,7 @@
     "model": "Onsite",
     "deadline": "",
     "post_date": "2026-10-25",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
