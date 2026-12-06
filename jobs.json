@@ -3580,7 +3580,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-06-16",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -3860,7 +3860,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-06-20",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -4630,7 +4630,7 @@
     "model": "Remote, Hybrid",
     "deadline": "",
     "post_date": "2026-08-14",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -5512,7 +5512,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-09-11",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -5540,7 +5540,7 @@
     "model": "Remote",
     "deadline": "",
     "post_date": "2026-09-13",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -7304,7 +7304,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-04-14",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -8270,7 +8270,7 @@
     "model": "Remote",
     "deadline": "",
     "post_date": "2026-10-20",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -8788,7 +8788,7 @@
     "model": "Onsite",
     "deadline": "",
     "post_date": "2026-11-04",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -8886,7 +8886,7 @@
     "model": "Onsite",
     "deadline": "",
     "post_date": "2026-11-02",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -8900,7 +8900,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-11-02",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -8942,7 +8942,7 @@
     "model": "Onsite",
     "deadline": "",
     "post_date": "2026-11-05",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -8984,7 +8984,7 @@
     "model": "Onsite",
     "deadline": "",
     "post_date": "2026-10-25",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
