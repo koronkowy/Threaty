@@ -850,7 +850,7 @@
     "model": "",
     "deadline": "",
     "post_date": "2026-05-27",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -4630,7 +4630,7 @@
     "model": "Remote, Hybrid",
     "deadline": "",
     "post_date": "2026-08-14",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -6100,7 +6100,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-09-24",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -8536,7 +8536,7 @@
     "model": "Remote",
     "deadline": "",
     "post_date": "2026-11-03",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
