@@ -8270,7 +8270,7 @@
     "model": "Remote",
     "deadline": "",
     "post_date": "2026-10-20",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -8584,7 +8584,7 @@
   {
     "title": "Intrusion Analyst - (Mid-Sr Levels)",
     "company": "Parsons",
-    "status": "active",
+    "status": "expired",
     "url": "https://jobs.parsons.com/jobs/intrusion-analyst-mid-sr-levels-baltimore-r-187982-jobs--cyber-security--",
     "company_url": "https://www.parsons.com",
     "listed_locations": "Baltimore, MD",
@@ -8654,7 +8654,7 @@
   {
     "title": "Cyber Forensics Analyst / Cyber Intrusion Analyst",
     "company": "Parsons",
-    "status": "active",
+    "status": "expired",
     "url": "https://jobs.parsons.com/jobs/cyber-forensics-analyst-cyber-intrusion-analyst-linthicum-r-186162-jobs--cyber-security--",
     "company_url": "https://www.parsons.com",
     "listed_locations": "Linthicum, MD",
