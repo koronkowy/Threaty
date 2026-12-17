@@ -850,7 +850,7 @@
     "model": "",
     "deadline": "",
     "post_date": "2026-05-27",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -4630,7 +4630,7 @@
     "model": "Remote, Hybrid",
     "deadline": "",
     "post_date": "2026-08-14",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -5512,7 +5512,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-09-11",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -6982,7 +6982,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-08-24",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -8290,7 +8290,7 @@
   {
     "title": "Associate, Threat Intelligence",
     "company": "Kroll",
-    "status": "active",
+    "status": "expired",
     "url": "https://careers.kroll.com/en/job/united-states/associate-threat-intelligence/21015040",
     "company_url": "https://careers.kroll.com",
     "listed_locations": "Remote (US)",
