@@ -850,7 +850,7 @@
     "model": "",
     "deadline": "",
     "post_date": "2026-05-27",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -4630,7 +4630,7 @@
     "model": "Remote, Hybrid",
     "deadline": "",
     "post_date": "2026-08-14",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -5512,7 +5512,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-09-11",
-    "needs_manual_check": true,
+    "needs_manual_check": false,
     "last_manual_check": ""
   },
   {
@@ -8270,7 +8270,7 @@
     "model": "Remote",
     "deadline": "",
     "post_date": "2026-10-20",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -8892,7 +8892,7 @@
   {
     "title": "Foreign Materiel Strategist",
     "company": "The MITRE Corporation",
-    "status": "active",
+    "status": "expired",
     "url": "https://careers.mitre.org/us/en/job/R117663/Foreign-Materiel-Strategist",
     "company_url": "https://careers.mitre.org/us/en",
     "listed_locations": "McLean, VA",
