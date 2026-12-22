@@ -6100,7 +6100,7 @@
     "model": "Hybrid",
     "deadline": "",
     "post_date": "2026-09-24",
-    "needs_manual_check": false,
+    "needs_manual_check": true,
     "last_manual_check": ""
   },
   {
@@ -8052,7 +8052,7 @@
   {
     "title": "SIEM Automation Consultant - 173427 - 175328",
     "company": "Piper Companies",
-    "status": "active",
+    "status": "expired",
     "url": "https://careers.pipercompanies.com/details/2584/siem_automation_consultant_173427_175328",
     "company_url": "http://www.pipercompanies.com",
     "listed_locations": "Remote (US)",
